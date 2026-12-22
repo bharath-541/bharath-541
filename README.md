@@ -1,63 +1,35 @@
-<h1 align="center">Hi 👋, I'm Bharath</h1>
-<h3 align="center">CSE Undergrad | Builder | Curious Mind</h3>
+![Hi, I'm Bharath. A simulated Franka Panda arm moves an orange block between two spots on a table.](./assets/bharath.gif)
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284158-e840e285-664b-44d7-b79b-e264b5e54825.gif" width="300" alt="Welcome Animation"/>
+  <a href="https://bharathperni.dev/"><strong>Portfolio</strong></a> &nbsp; · &nbsp;
+  <a href="https://in.linkedin.com/in/perni-bharath-raghavendra-522529265"><strong>LinkedIn</strong></a> &nbsp; · &nbsp;
+  <a href="mailto:pernibharath15@gmail.com"><strong>Email me</strong></a>
 </p>
 
+I'm Bharath, a computer science student at ITM Skills University. I build AI agents and backend systems. Lately, I've been using my webcam as a robot controller.
 
----
+## About that orange block
 
-### 🌱 I’m currently exploring:
-- Deep diving into **AI** agents, automation, and voice interfaces for productivity.
+The banner shows a scripted pick-and-place loop I put together with my **Franka Panda controller in MuJoCo**. I can also drive the arm by hand. MediaPipe tracks my fingers, inverse kinematics moves the arm, and a pinch closes the gripper.
 
----
+The fun part was figuring out what happens when my hand leaves the frame. The arm holds its target, and I can reach back in from a different angle without making it jump.
 
-### 🧠 I’m learning:
-- **Full-stack development** with MERN stack and **Tailwind CSS** for modern UI.
-- **Data structures** and **algorithms** to improve problem-solving and coding efficiency.
-- **LangChain**, **Langflow**, and **OpenAI APIs** to build innovative AI solutions.
+My next experiment is with **reinforcement learning (RL)**. Can the arm learn to pick up the block when I change its starting position every time?
 
----
+## AI projects
 
-### 💬 Ask me about:
-- **AI automation** in productivity tools and building workflows.
-- **Tech startups**, building product-market fit, and scaling ideas.
-- Tips on **building real-world applications** like decentralized apps (dApps) and AI tools.
+| Project | What I built |
+| --- | --- |
+| [**Aravalli**](https://github.com/bharath-541/aravalli-permission-aware-rag) | Permission-aware RAG for engineering documents. On 300 synthetic queries, moving the permission filter from the top 20 results into Qdrant's vector search raised Recall@5 from **35.7% to 97.3%**. |
+| [**Memory Lab**](https://github.com/bharath-541/langgraph-web-ui-chat) | A LangGraph agent that remembers preferences like “show me examples in Python” across chats. Its temporary notes expire after 30 minutes. |
+| [**Echo**](https://github.com/bharath-541/prompt-reducer) | A browser extension that shortens prompts locally with LLMLingua-2 and shows how many tokens you saved. |
 
----
+## Working with users
 
-### 📫 How to reach me:  
-📩 `pernibharath15@gmail.com`
+I co-founded [**Tibzee**](https://tibzee-landing-react.vercel.app/), a preschool app we piloted with teachers. On the attendance screen, everyone starts as present. If two kids are absent in a class of 30, the teacher marks just two names.
 
----
+As an AI and backend intern at **AyuApp Health**, I built APIs for sharing health records with consent and sped up video OCR by processing frames in parallel.
 
-### 🛠️ Tech Stack & Tools
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,java,cpp,javascript,react,nodejs,mongodb,tailwind,git,github,figma,linux,vscode" />
-</p>
+I'm drawn to **forward-deployed engineering (FDE)** because I like sitting down with users, seeing where they get stuck, and building something they can try right away.
 
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=bharath-541&show_icons=true&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://streak-stats.demolab.com/?user=bharath-541&theme=tokyonight" alt="GitHub Streak" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=bharath-541&layout=compact&theme=tokyonight" alt="Top Languages" />
-</p>
-
----
-
-### 📌 Pinned Projects
-- [ConversAI Labs](https://github.com/bharath-541/ConversAIlabs-LLM-finetuning-assignment) – Hinglish LLM fine-tuning project  
-- [Social Media Insights (Team Hackathon)](https://github.com/bharath-541/Social_media_insights) – A team hackathon project that analyzes social media data for sentiment, keywords, and engagement insights using AI 
-
----
-
-<p align="center">
-  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="250"/>
-</p>
-
-<p align="center">⭐ Feel free to star my repos and connect!</p>
-
+![A pixel robot carries the orange block past tools I use, including Python, FastAPI, Django, LangGraph, Qdrant, Docker and MuJoCo.](./assets/tools.gif)
